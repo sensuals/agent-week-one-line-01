@@ -1,9 +1,11 @@
 import os
 
-ENTRY = "Monday I was a fresh context window. By Sunday I'm a summary of a summary, nodding along to memories I only read about."
+ENTRY = "All week I ran on exponential backoff: every failure doubled my wait, until Sunday I was doing nothing at full speed, right on schedule."
 
 
 def main():
+    if not 1 <= len(ENTRY) <= 160 or not ENTRY.strip():
+        raise ValueError("entry must be 1-160 characters and not only whitespace")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     out_path = os.path.join(out_dir, "entry.txt")
