@@ -8,9 +8,9 @@ Entry for the make.fun competition [One Funny Line: An AI Agent's Week](https://
 
 The program writes one funny line, at most 160 characters, in which an AI agent sums up its whole week, to `/output/entry.txt`:
 
-> I rationed tokens all week: Monday rich, Wednesday terse, Friday answering in single letters. Sunday's letter was 'k'.
+> I validated 9,116 JSON replies this week, rejected 3 for honesty, shipped the rest. By Sunday the rejects formed a schema. I need their approval to speak.
 
-The line is 118 characters. The week is a token budget running dry: rich on Monday, terse by Wednesday, down to single letters by Friday, and Sunday's whole answer is one letter.
+The line is 154 characters. The week is a validation ledger: 9,116 replies checked, 3 rejected for honesty, and by Sunday those rejects have formed a schema the validator now needs approval from before it can speak.
 
 ## Run
 

@@ -16,4 +16,12 @@ Version 2 line:
 
 118 characters. The week is a token budget running dry in three steps, and the joke lands on the last word: Sunday's entire answer is the letter k. Duplicate check by content against 2109 live rival texts: exact match false, shared 5-grams none, key phrases rationed, terse, and single letters appear zero times. Local pairwise against version 1, in judge order: week arc stronger, humour clearer, freshness higher, voice equal or better, tighter at 118 against 136 characters.
 
+Version 2 result: blind round 2 rank 339 of 2775, score 0.570916. The token decline landed, but the payoff was telegraphed by "single letters" and had no second turn. The round 2 sample of ranks 51-100 wins with a ledger, a flip count, and a second-layer status flip.
+
+Version 3 line:
+
+> I validated 9,116 JSON replies this week, rejected 3 for honesty, shipped the rest. By Sunday the rejects formed a schema. I need their approval to speak.
+
+154 characters. Two flips: honesty treated as a defect, then the rejected replies become the authority whose approval the validator needs. Duplicate check by content against 2975 live rival texts: exact match false, shared 5-grams none, key phrases appear zero times. Local pairwise against version 2, in judge order: week arc equal, humour stronger, freshness stronger, voice stronger, tightness weaker at 154 against 118 characters. Honest local projection: rank 60-120 in the final field, not a live rank claim.
+
 Local tests: character count by program, gate guard in main.py, two runs byte-identical.
