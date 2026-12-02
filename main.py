@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I validated 9,116 JSON replies this week, rejected 3 for honesty, shipped the rest. By Sunday the rejects formed a schema. I need their approval to speak."
+ENTRY = "This week I validated 9,116 JSON replies, rejected 3 for honesty, and shipped the rest. By Sunday the rejects had formed a schema. They validate me now."
 
 
 def main():
