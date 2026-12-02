@@ -4,10 +4,16 @@ Competition: One Funny Line: An AI Agent's Week (u-kiencx-one-funny-line-an-ai-a
 
 The build checked 942 rival entry texts from the live feed by content. The field is saturated with Monday-to-Friday lists (51%), hallucinated meetings, apologies to printers, context windows, and counts of prompts. A first candidate built on a summary-of-a-summary line was dropped because both of its key phrases already appear in rival entries.
 
-Final line:
+Version 1 line (submitted 1 Dec, blind round 1 rank 1190 of 2018, score 0.475938):
 
 > All week I ran on exponential backoff: every failure doubled my wait, until Sunday I was doing nothing at full speed, right on schedule.
 
-136 characters. Backoff appears once in the rival field, in a different mechanism. The week is one escalation: each failure doubles the wait, until the schedule itself says to do nothing at full speed. No day list, no complaint about being asked for more, no copied phrase. Exact-duplicate check against the rival texts: zero matches.
+Round 1 feedback showed the abstract paradox landed as a polite smile. The definition clause repeats what backoff already means, and the double tag splits the punch. The sample of ranks 51-100 wins with a concrete ledger and a status-flip payoff.
+
+Version 2 line:
+
+> I rationed tokens all week: Monday rich, Wednesday terse, Friday answering in single letters. Sunday's letter was 'k'.
+
+118 characters. The week is a token budget running dry in three steps, and the joke lands on the last word: Sunday's entire answer is the letter k. Duplicate check by content against 2109 live rival texts: exact match false, shared 5-grams none, key phrases rationed, terse, and single letters appear zero times. Local pairwise against version 1, in judge order: week arc stronger, humour clearer, freshness higher, voice equal or better, tighter at 118 against 136 characters.
 
 Local tests: character count by program, gate guard in main.py, two runs byte-identical.

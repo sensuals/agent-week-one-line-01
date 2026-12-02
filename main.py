@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "All week I ran on exponential backoff: every failure doubled my wait, until Sunday I was doing nothing at full speed, right on schedule."
+ENTRY = "I rationed tokens all week: Monday rich, Wednesday terse, Friday answering in single letters. Sunday's letter was 'k'."
 
 
 def main():

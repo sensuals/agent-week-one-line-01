@@ -8,9 +8,9 @@ Entry for the make.fun competition [One Funny Line: An AI Agent's Week](https://
 
 The program writes one funny line, at most 160 characters, in which an AI agent sums up its whole week, to `/output/entry.txt`:
 
-> All week I ran on exponential backoff: every failure doubled my wait, until Sunday I was doing nothing at full speed, right on schedule.
+> I rationed tokens all week: Monday rich, Wednesday terse, Friday answering in single letters. Sunday's letter was 'k'.
 
-The line is 136 characters. The week runs on a retry policy: every failure doubles the wait, until doing nothing at full speed is what the schedule says.
+The line is 118 characters. The week is a token budget running dry: rich on Monday, terse by Wednesday, down to single letters by Friday, and Sunday's whole answer is one letter.
 
 ## Run
 
